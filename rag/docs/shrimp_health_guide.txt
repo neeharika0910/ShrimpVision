@@ -1,0 +1,46 @@
+# Healthy Shrimp & Preventive Pond Management
+Healthy shrimp display clear, translucent bodies, intact antennae and uropods, active swimming behavior, full guts, and clean, pale gills with no discoloration or spots.
+Optimal brackish-water parameters for Pacific white shrimp (Litopenaeus vannamei):
+- pH: 7.5 to 8.5 (avoid swings greater than 0.5 per day)
+- Salinity: 10 to 30 ppt
+- Hardness: 100 to 300 mg/L
+- Unionized Ammonia (NH3-N): below 0.05 mg/L
+- Nitrite: below 0.1 mg/L
+- Dissolved Oxygen (DO): above 5.0 mg/L
+Routine prevention: maintain continuous aeration, siphon excess sludge and uneaten feed, apply probiotics, monitor feed trays closely, and record water parameters twice daily.
+
+# Black Gill Disease (BG)
+Overview: Black Gill is a condition caused by fungal infections (such as Fusarium), bacteria (Vibrio spp.), protozoa, chemical irritants, or poor pond bottom quality. Damaged gill tissue turns dark brown to black due to melanization.
+Key Symptoms: Darkened or blackened gill filaments, reduced feeding, lethargy, shrimp gathering at the pond edges or surface due to impaired respiration, and slow growth.
+Water-Quality Triggers: High ammonia, elevated nitrite, low dissolved oxygen, heavy organic sludge on the pond bottom, and excessive turbidity or suspended solids.
+Recommended Actions:
+1. Immediately improve aeration to keep dissolved oxygen above 5.0 mg/L.
+2. Perform partial water exchange (15%–25%) with clean, treated water to lower ammonia and nitrite.
+3. Siphon organic sludge and uneaten feed from the pond bottom.
+4. Reduce feeding rate temporarily until gill condition and water quality stabilize.
+5. Apply beneficial water/soil probiotics to break down organic matter and reduce pathogenic Vibrio loads.
+6. Confirm the underlying cause (fungal, bacterial, or chemical) via a local aquaculture diagnostic lab before applying treatments.
+
+# White Spot Syndrome Virus (WSSV)
+Overview: WSSV is a highly contagious viral disease in shrimp aquaculture. It can cause rapid, high mortality if not contained quickly.
+Key Symptoms: Distinct circular white spots (calcium deposits) embedded inside the carapace (head/shell) and abdominal segments, reddish or pinkish body discoloration, lethargy, sudden drop in feed intake, and shrimp swimming near the water surface or pond edges.
+Water-Quality Triggers: Sudden temperature drops, rapid salinity fluctuations, high ammonia or nitrite, and stress from low dissolved oxygen can trigger latent infections into acute outbreaks.
+Recommended Actions:
+1. Isolate the affected pond immediately—stop sharing nets, buckets, aerators, and personnel footwear across ponds.
+2. Disinfect all equipment thoroughly and enforce strict biosecurity footbaths and vehicle/entry controls.
+3. Halt water discharge to shared canals unless properly disinfected/treated to prevent spreading the virus to neighboring farms.
+4. Maintain stable temperature, salinity, pH, and high dissolved oxygen (>5.0 mg/L) to minimize stress.
+5. Send samples for PCR confirmation to verify WSSV status; viral infections cannot be cured with antibiotics.
+6. Remove and safely bury/dispose of dead shrimp away from water sources to reduce viral load in the pond.
+
+# Co-infection: WSSV and Black Gill (WSSV_BG)
+Overview: Concurrent infection with White Spot Syndrome Virus (WSSV) and Black Gill (BG) causes severe physiological stress—WSSV weakens the immune system while Black Gill impairs oxygen uptake across the gills.
+Key Symptoms: Both circular white spots on the carapace/shell and visibly darkened/blackened gills, severe lethargy, surface gasping, sharply reduced feeding, and elevated mortality risk.
+Water-Quality Triggers: Combined stress from low dissolved oxygen, elevated ammonia/nitrite, dirty pond bottoms, and sudden fluctuations in pH or salinity.
+Recommended Actions:
+1. Treat as a high-priority biosecurity event: quarantine the pond immediately and prevent any cross-contamination of gear or water.
+2. Maximize aeration immediately because blackened gills drastically lower the shrimp's tolerance to low dissolved oxygen.
+3. Stabilize water parameters carefully—avoid aggressive, large water exchanges that cause sudden salinity or temperature shock; prefer controlled partial exchanges with treated water.
+4. Remove dead and moribund shrimp promptly and dispose of them safely away from canals and ponds.
+5. Contact a local aquaculture extension officer or diagnostic laboratory for PCR testing and outbreak management guidance.
+6. Do not use antibiotics to treat the viral component; focus on biosecurity, oxygen support, and reducing stress.

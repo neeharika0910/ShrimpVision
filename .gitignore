@@ -1,0 +1,24 @@
+# Environment variables & secrets
+.env
+*.env
+
+# Python virtual environment & cache
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / React frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Large dataset & local vector index (rebuildable)
+ml/dataset/
+rag/faiss_index/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
