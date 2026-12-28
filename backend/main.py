@@ -1,5 +1,6 @@
 import shutil
 import sys
+import os
 import tempfile
 from pathlib import Path
 
@@ -21,14 +22,19 @@ from water_analyzer import analyze_water
 app = FastAPI(title="ShrimpVision API")
 
 # Allow React (Vite dev server) to call this API
+ALLOWED_ORIGINS = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    os.getenv("FRONTEND_URL", ""),
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=[o for o in ALLOWED_ORIGINS if o],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 @app.get("/")
 def root():
