@@ -15,13 +15,11 @@ sys.path.insert(0, str(ROOT_DIR / "rag"))
 sys.path.insert(0, str(ROOT_DIR / "backend"))
 
 from database import get_history, save_screening
-from predict import predict_image
-from rag_pipeline import generate_health_profile
 from water_analyzer import analyze_water
 
 app = FastAPI(title="ShrimpVision API")
 
-# Allow React (Vite dev server) to call this API
+# Allow React (Vite dev server) and deployed frontend to call this API
 ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
@@ -35,6 +33,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
 
 @app.get("/")
 def root():
@@ -51,6 +50,9 @@ async def analyze_shrimp(
     nitrite: float = Form(...),
     dissolved_oxygen: float = Form(...),
 ):
+    from predict import predict_image
+    from rag_pipeline import generate_health_profile
+
     suffix = Path(image.filename or "upload.jpg").suffix or ".jpg"
     tmp_path = None
 
